@@ -1,0 +1,18 @@
+{
+  "/core-api": {
+    "target": "http://127.0.0.1:8000",
+    "secure": false,
+    "changeOrigin": true,
+    "pathRewrite": {
+      "^/core-api": ""
+    }
+  },
+  "/ai-api": {
+    "target": "http://127.0.0.1:8001",
+    "secure": false,
+    "changeOrigin": true,
+    "pathRewrite": {
+      "^/ai-api": ""
+    }
+  }
+}

@@ -1,0 +1,54 @@
+<main class="shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-mark">FC</span>
+      <div>
+        <p class="brand-eyebrow">Training Companion</p>
+        <h1>Fitness Copilot</h1>
+      </div>
+    </div>
+
+    <nav class="nav-list" aria-label="Primary">
+      @for (item of navigation; track item.route) {
+        <a
+          class="nav-item"
+          [routerLink]="item.route"
+          routerLinkActive="active"
+          [routerLinkActiveOptions]="{ exact: true }"
+        >
+          <span class="nav-icon">{{ item.icon }}</span>
+          <span>{{ item.label }}</span>
+        </a>
+      }
+    </nav>
+
+    <div class="sidebar-card">
+      <p class="card-label">UI direction</p>
+      <strong>Clean health app</strong>
+      <p>
+        Focused navigation, calmer surfaces, stronger hierarchy, and a first-class food logging flow.
+      </p>
+      <div class="profile-chip">
+        <span>Active profile</span>
+        <strong>{{ session.activeProfileId() || 'Not selected' }}</strong>
+      </div>
+    </div>
+  </aside>
+
+  <section class="content">
+    <header class="topbar">
+      <div>
+        <p class="topbar-eyebrow">Personal Coaching Dashboard</p>
+        <h2>Fitness Copilot</h2>
+      </div>
+
+      <div class="topbar-actions">
+        <a [routerLink]="primaryHeaderRoute()" class="primary-button">
+          {{ primaryHeaderLabel() }}
+        </a>
+      </div>
+    </header>
+
+    <router-outlet />
+  </section>
+</main>

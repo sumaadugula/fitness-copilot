@@ -1,0 +1,58 @@
+# -----------------------------
+# OS / editor files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+.idea/
+.vscode/
+
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+.venv/
+venv/
+env/
+
+fcp-venv/
+fc-ai-venv/
+streamlit-venv/
+
+# -----------------------------
+# Node / Angular
+# -----------------------------
+node_modules/
+dist/
+.angular/
+coverage/
+*.tsbuildinfo
+
+# npm / yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# -----------------------------
+# Streamlit / local app artifacts
+# -----------------------------
+.streamlit/secrets.toml
+
+# -----------------------------
+# Build / temp files
+# -----------------------------
+tmp/
+temp/
+*.log

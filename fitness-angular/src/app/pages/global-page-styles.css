@@ -1,0 +1,7 @@
+.page-surface {
+  background: rgba(255,255,255,0.76);
+  border: 1px solid rgba(118,139,127,0.16);
+  border-radius: 28px;
+  padding: 26px;
+  box-shadow: 0 20px 45px rgba(24, 46, 37, 0.06);
+}
