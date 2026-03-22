@@ -1,5 +1,20 @@
 # Fitness Copilot Monorepo
 
+Fitness Copilot is an AI-powered fitness and nutrition app that helps users create personalized workout plans, estimate meal calories and macros, log daily activity, track calories burned, and monitor progress over time. With built-in coaching, food photo analysis, workout logging, and day-wise history, it brings planning, tracking, and guidance into one smart health companion.
+
+### Key Features
+
+- Your AI-powered fitness and nutrition companion
+- Smarter workouts, simpler nutrition, better consistency
+- Personalized fitness planning and food tracking in one app
+- Train better, eat smarter, track everything
+- An intelligent copilot for fitness, food, and progress
+
+### Demo
+
+A demo can be viewed here: [Fitness Copilot Demo](https://drive.google.com/file/d/1AHuHmMcNPrSlbbH6cTI44ovKdpkCy4NY/view)
+
+## What's in this repository?
 This repository contains multiple applications that together form a fitness coaching platform.
 
 At a high level, the system includes:
